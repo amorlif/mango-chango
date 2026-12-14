@@ -1,0 +1,5 @@
+bf3528c6f41dbecfb03366ec87cf6404426797b7cc04b16b5dda434c0999b8bc  MangoChango.exe
+86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5  WebView2Loader.dll
+9bac75cefae265ddc67091128b114d47245808a18c27290c8217f1bc8b92c8ce  Mango-Chango-1.0.7-windows-setup.exe
+4e94b55094b29c4a2bcdde7f3975e52b621f6fe17c24fd3977c5a6d5d7944328  MangoChango-portable-1.0.7.zip
+836d3f92ce61183a9c0baf2191be2a0482c4e3cc4631dcde5fdf1253911ff4c5  mango-icon.png
